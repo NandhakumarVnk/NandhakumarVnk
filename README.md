@@ -131,38 +131,6 @@ A machine-learning and graph-based cybersecurity system designed to identify mal
 <br/>
 
 <details>
-<summary><b>RideMart — Full Stack Ride-Hailing Platform</b></summary>
-
-<br/>
-
-A production-oriented **full-stack ride-hailing platform** inspired by modern mobility applications, with dedicated workflows for users, drivers and administrators.
-
-| Category | Details |
-|---|---|
-| **Stack** | React · Spring Boot · PostgreSQL · JavaScript |
-| **Scale** | Multi-role platform with User, Driver and Admin modules |
-| **Performance** | Component-based frontend and REST-oriented backend architecture |
-| **Security** | Role-based application workflows and backend validation |
-| **Impact** | End-to-end ride-booking platform architecture |
-| **Repository** | [GitHub](https://github.com/NandhakumarVnk) |
-
-### Engineering Scope
-
-- Designed separate interfaces for **Users, Drivers and Administrators**.
-- Built reusable React-based frontend components.
-- Designed backend services using Spring Boot.
-- Structured relational data using PostgreSQL.
-- Developed REST-based communication between frontend and backend.
-- Focused on scalable UI architecture and maintainable project structure.
-
-**Core Technologies:** `React` `Spring Boot` `Java` `PostgreSQL` `REST API`
-
-</details>
-
-<br/>
-
-
-<details>
 <summary><b>MediMart — Online Medicine Store</b></summary>
 
 <br/>
@@ -187,8 +155,10 @@ A full-stack e-commerce platform for online medicine management with product, in
 - Structured the application into reusable frontend and backend components.
 
 **Core Technologies:** `React` `Node.js` `Express.js` `MongoDB`
-<br/>
+
 </details>
+
+<br/>
 
 <details>
 <summary><b>Traffic Sign Classification – TensorFlow</b></summary>
@@ -214,6 +184,37 @@ An end-to-end **computer vision and deep learning system** for automated road-si
 - Engineered a real-time OpenCV recognition interface featuring HSV color-based dynamic sign localization, Non-Maximum Suppression, temporal box smoothing, and full-screen HUD display.
 
 **Core Technologies:** `Python` `TensorFlow` `Keras` `OpenCV` `CNN` `NumPy` `Pandas` `scikit-learn`
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>RideMart — Full Stack Ride-Hailing Platform</b></summary>
+
+<br/>
+
+A production-oriented **full-stack ride-hailing platform** inspired by modern mobility applications, with dedicated workflows for users, drivers and administrators.
+
+| Category | Details |
+|---|---|
+| **Stack** | React · Spring Boot · PostgreSQL · JavaScript |
+| **Scale** | Multi-role platform with User, Driver and Admin modules |
+| **Performance** | Component-based frontend and REST-oriented backend architecture |
+| **Security** | Role-based application workflows and backend validation |
+| **Impact** | End-to-end ride-booking platform architecture |
+| **Repository** | [GitHub](https://github.com/NandhakumarVnk) |
+
+### Engineering Scope
+
+- Designed separate interfaces for **Users, Drivers and Administrators**.
+- Built reusable React-based frontend components.
+- Designed backend services using Spring Boot.
+- Structured relational data using PostgreSQL.
+- Developed REST-based communication between frontend and backend.
+- Focused on scalable UI architecture and maintainable project structure.
+
+**Core Technologies:** `React` `Spring Boot` `Java` `PostgreSQL` `REST API`
 
 </details>
 ---
