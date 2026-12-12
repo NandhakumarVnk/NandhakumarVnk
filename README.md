@@ -187,9 +187,35 @@ A full-stack e-commerce platform for online medicine management with product, in
 - Structured the application into reusable frontend and backend components.
 
 **Core Technologies:** `React` `Node.js` `Express.js` `MongoDB`
-
+<br/>
 </details>
 
+<details>
+<summary><b>Traffic Sign Classification – TensorFlow</b></summary>
+
+<br/>
+
+An end-to-end **computer vision and deep learning system** for automated road-sign classification and **real-time camera recognition** toward intelligent transportation and autonomous driving applications.
+
+| Category | Details |
+|---|---|
+| **Stack** | Python · TensorFlow/Keras · OpenCV · NumPy · Pandas · scikit-learn |
+| **Dataset** | 13 road-sign classes (665 sign crops extracted from 652 YOLOv11 street scenes) |
+| **Performance** | **99.16%** validation accuracy · **96.77%** held-out test accuracy · **97.15%** Macro F1 |
+| **Latency & Mode** | **4.26 ms** per crop on CPU · Full-screen live camera feed with dynamic bounding boxes |
+| **Impact** | Enables low-latency automated sign recognition for ADAS and smart transportation |
+| **Repository** | [GitHub](https://github.com/NandhakumarVnk/Traffic_Sign_classification) |
+
+### Engineering Scope
+
+- Built a YOLOv11-to-classification preprocessing pipeline with padded sign cropping, BGR-to-RGB standardization, normalization, and scene-level stratified train/validation/test splitting.
+- Designed and trained a 3-block Convolutional Neural Network (`TrafficSignCNN`, 306,925 parameters) with calibrated `BatchNormalization`, `GlobalAveragePooling2D`, balanced class weights, and image augmentation.
+- Evaluated generalization on strictly unseen test images using per-class precision/recall/F1 metrics, confusion matrix analysis, and CPU inference latency benchmarking.
+- Engineered a real-time OpenCV recognition interface featuring HSV color-based dynamic sign localization, Non-Maximum Suppression, temporal box smoothing, and full-screen HUD display.
+
+**Core Technologies:** `Python` `TensorFlow` `Keras` `OpenCV` `CNN` `NumPy` `Pandas` `scikit-learn`
+
+</details>
 ---
 
 # Experience
