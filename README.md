@@ -118,7 +118,7 @@ A machine-learning and graph-based cybersecurity system designed to identify mal
 | **Performance** | Designed around automated network traffic analysis and classification |
 | **Security** | Cyber-attack detection and network anomaly identification |
 | **Impact** | Applies intelligent detection techniques to next-generation wireless security |
-| **Repository** | [GitHub](https://github.com/NandhakumarVnk) |
+| **Repository** | [GitHub](https://github.com/NandhakumarVnk/5G-Wireless-Intrusion-Detection-System) |
 
 ### Engineering Scope
 
@@ -165,35 +165,6 @@ A production-oriented **full-stack ride-hailing platform** inspired by modern mo
 
 <br/>
 
-<details>
-<summary><b>Face Recognition Attendance System</b></summary>
-
-<br/>
-
-A computer-vision-based attendance management platform using facial recognition with dedicated dashboards for professors and students.
-
-| Category | Details |
-|---|---|
-| **Stack** | Python · Flask · React · OpenCV |
-| **Scale** | Professor and Student dashboard architecture |
-| **Performance** | Automated face-based attendance workflow |
-| **Security** | Role-separated application access |
-| **Impact** | Reduces manual attendance workflows through computer vision |
-| **Repository** | [GitHub](https://github.com/NandhakumarVnk) |
-
-### Engineering Scope
-
-- Implemented computer-vision processing using OpenCV.
-- Built backend services using Flask.
-- Developed separate Professor and Student dashboards.
-- Automated attendance recording through facial recognition.
-- Connected computer-vision processing with a web-based application workflow.
-
-**Core Technologies:** `Python` `OpenCV` `Flask` `React` `Computer Vision`
-
-</details>
-
-<br/>
 
 <details>
 <summary><b>MediMart — Online Medicine Store</b></summary>
@@ -247,105 +218,7 @@ I have developed multiple academic and personal software systems spanning **full
 
 ---
 
-# Achievements
 
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| **Engineering Projects** | Developed multiple full-stack, AI/ML, computer-vision and networking systems |
-| **Academic Engineering** | Applied software engineering and intelligent-system concepts to practical projects |
-| **Technical Development** | Continuously building expertise across software engineering, AI/ML and backend technologies |
-
-</div>
-
----
-
-# Certifications
-
-### AWS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
-
-</div>
-
-### Oracle
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-
-</div>
-
-### NPTEL
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/NPTEL-1F2937?style=for-the-badge&logo=academia&logoColor=white"/>
-
-</div>
-
-### Cisco
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
-
-</div>
-
----
-
-# Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-0B0F0C?style=for-the-badge&logo=hackerrank&logoColor=00EA64"/>
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# GitHub Analytics
-
-<div align="center"> <img src="./profile/stats.svg" width="49%" /> <img src="./profile/top-langs.svg" width="49%" />
-
-<br><br>
-
-<a href="https://github.com/NandhakumarVnk"> <img src="https://streak-stats.demolab.com?user=NandhakumarVnk&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=8B5CF6&dates=6B7280&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=12" width="70%"/> </a> </div>
-
----
-
-# GitHub Trophies
-
-<div align="center"> <img src="./profile/trophy.svg" width="95%" alt="GitHub Trophies"/> </div>
----
-
-# Contribution Activity
-
-<div align="center"> <img src="https://raw.githubusercontent.com/NandhakumarVnk/NandhakumarVnk/output/activity-graph.svg" width="100%" alt="GitHub Contribution Activity"/> </div>
----
-
-# Contribution Snake
-
-<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NandhakumarVnk/NandhakumarVnk/output/github-contribution-grid-snake-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NandhakumarVnk/NandhakumarVnk/output/github-contribution-grid-snake.svg"> <img src="https://raw.githubusercontent.com/NandhakumarVnk/NandhakumarVnk/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/> </picture> </div>
-
----
 
 # Current Focus
 
