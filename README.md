@@ -27,10 +27,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=NandakumarVnk&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/Nknandha?label=FOLLOWERS&style=for-the-badge&color=4C1D95&logo=github"/>
-<img src="https://img.shields.io/github/stars/Nknandha?label=STARS&style=for-the-badge&color=6D28D9&logo=github"/>
-
 </div>
 
 ---
